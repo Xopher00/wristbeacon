@@ -1,0 +1,22 @@
+name: WristBeacon
+options:
+  bundleIdPrefix: com.example.wristbeacon
+  deploymentTarget:
+    watchOS: "10.0"
+targets:
+  WristBeacon:
+    type: application
+    platform: watchOS
+    sources:
+      - Sources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: WristBeacon
+        WKApplication: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.wristbeacon
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_KEY_UILaunchStoryboardName: ""

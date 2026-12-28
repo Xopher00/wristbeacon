@@ -1,0 +1,6 @@
+WristBeacon.xcodeproj/
+build/
+DerivedData/
+*.ipa
+*.xcarchive
+.DS_Store
